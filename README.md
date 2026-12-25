@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎬 [YOUR NAME]: THE DIRECTOR'S CUT
+# 🎬 [NITIN JANGID]: THE DIRECTOR'S CUT
 
 ### 🎓 1st Year Student | AI & Data Science
 ### 🎬 Reel & Video Editor
